@@ -16,9 +16,13 @@
 
 ## Contribution City — 2026
 
-<picture>
-  <img alt="Contribution City: 3D skyline of 2026 GitHub contributions, each building is one day, height grows with the number of contributions" src="profile-green-animate.svg" width="100%">
-</picture>
+<p align="center" >
+	<picture>
+	  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/<github_user>/<repository>/output-3d-contrib/night.svg" />
+	  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/<github_user>/<repository>/output-3d-contrib/day.svg" />
+	  <img alt="github profile contributions chart"    src="https://raw.githubusercontent.com/<github_user>/<repository>/output-3d-contrib/day.svg" />
+	</picture>
+</p>
 
 *Every building is one day of 2026*
 
