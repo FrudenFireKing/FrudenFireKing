@@ -5,27 +5,34 @@
 
 **Data Scientist & Data Analyst — MAI x Beeline ML**
 
-[![Profile views](https://komarev.com/ghpvc/?username=FrudenFireKing&style=flat-square&color=0969DA&abbreviated=true)](https://github.com/FrudenFireKing)
+<p align="center">
+  <img src="./assets/player-hud.svg" width="100%" alt="Fedor's animated player HUD"/>
+</p>
 
-[![Telegram](https://img.shields.io/badge/Telegram-fedosik__gm-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/fedosik_gm)
-[![Email](https://img.shields.io/badge/Email-worki277ng@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:worki277ng@gmail.com)
+[![Profile views](https://komarev.com/ghpvc/?username=FrudenFireKing&style=flat-square&color=0969DA&abbreviated=true&labelColor=161B22)](https://github.com/FrudenFireKing)
+[![Telegram](https://img.shields.io/badge/Telegram-fedosik__gm-2CA5E0?style=flat-square&logo=telegram&logoColor=white&labelColor=161B22)](https://t.me/fedosik_gm)
+[![Email](https://img.shields.io/badge/Email-worki277ng@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=161B22)](mailto:worki277ng@gmail.com)
 
-**English**
 
 </div>
 
-## Contribution City — 2026
-
-<p align="center" >
-	<picture>
-	  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/<github_user>/<repository>/output-3d-contrib/night.svg" />
-	  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/<github_user>/<repository>/output-3d-contrib/day.svg" />
-	  <img alt="github profile contributions chart"    src="https://raw.githubusercontent.com/<github_user>/<repository>/output-3d-contrib/day.svg" />
-		<img src="https://raw.githubusercontent.com/FrudenFireKing/FrudenFireKing/output-3d-contrib/profile-green-animate.svg" width="100%">
-	</picture>
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/FrudenFireKing/FrudenFireKing/output-3d-contrib/profile-night-green.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/FrudenFireKing/FrudenFireKing/output-3d-contrib/profile-green-animate.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/FrudenFireKing/FrudenFireKing/output-3d-contrib/profile-green-animate.svg"
+      width="100%"
+      alt="3D Contribution Graph"
+    />
+  </picture>
 </p>
-
-*Every building is one day of 2026*
 
 <!-- The skyline is refreshed daily by .github/workflows/profile-3d-contrib.yml
      (yoshi389111/github-profile-3d-contrib). Until the first run, the committed
