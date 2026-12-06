@@ -5,11 +5,11 @@
 
 **Data Scientist & Data Analyst — MAI x Beeline ML**
 
-![Skeleton animation](https://raw.githubusercontent.com/FrudenFireKing/FrudenFireKing/main/assets/skeleton.gif)
-
 [![Profile views](https://komarev.com/ghpvc/?username=FrudenFireKing&style=flat-square&color=0969DA&abbreviated=true&labelColor=161B22)](https://github.com/FrudenFireKing)
 [![Telegram](https://img.shields.io/badge/Telegram-fedosik__gm-2CA5E0?style=flat-square&logo=telegram&logoColor=white&labelColor=161B22)](https://t.me/fedosik_gm)
 [![Email](https://img.shields.io/badge/Email-worki277ng@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=161B22)](mailto:worki277ng@gmail.com)
+
+![dog and turtle animation](https://raw.githubusercontent.com/FrudenFireKing/FrudenFireKing/main/assets/dog.gif)
 
 
 </div>
